@@ -2,7 +2,7 @@
 
 # Hi, I'm Sumith
 
-**AI Engineer · Applied NLP · Product Engineering**  
+**Customer Support Associate · AI Engineer · Applied NLP ·**  
 Hyderabad, India
 
 [Portfolio](https://sumith9803.github.io/sumithtir-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sumithtir) · [Email](mailto:sumithtir@gmail.com)
